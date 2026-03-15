@@ -1,0 +1,58 @@
+
+:root {
+	--blur-amount: 1px;
+	--blur-amount2: 1px;
+}
+
+p.s-y_bCXRrkrYfP {
+	color: red;
+}
+
+a.s-y_bCXRrkrYfP {
+	text-decoration: overline;
+	color: inherit;
+}
+
+p.s-y_bCXRrkrYfP > :where(.s-y_bCXRrkrYfP):not(button) {
+	font-weight: 700;
+}
+
+.blur.s-y_bCXRrkrYfP {
+	filter: blur(1px);
+}
+
+.blur.s-y_bCXRrkrYfP:hover {
+	filter: blur(var(--blur-amount2));
+}
+
+.dynamic-blur.s-y_bCXRrkrYfP {
+	filter: blur(var(--blur-amount));
+}
+
+.m.s-y_bCXRrkrYfP {
+	margin: 4px 2px;
+}
+
+p.s-y_bCXRrkrYfP {
+	font-family: monospace;
+}
+
+.s-y_bCXRrkrYfP{}
+
+/*# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiK3BhZ2Uuc3ZlbHRlIiwic291cmNlcyI6WyIrcGFnZS5zdmVsdGUiXSwic291cmNlc0NvbnRlbnQiOlsiPHNjcmlwdCBsYW5nPVwidHNcIj5cblx0bGV0IHggPSAkc3RhdGUoMCk7XG48L3NjcmlwdD5cblxuPGJ1dHRvbiBvbmNsaWNrPXsoKSA9PiB7IHgrKyB9fT5Db3VudGVyOiB7eH08L2J1dHRvbj5cblxuPHA+XG5cdEJhc2ljIGZyb250ZW5kXG5cdDxhIGNsYXNzPVwibSB7eCAlIDUgPT0gMCA/ICdibHVyIGR5bmFtaWMtYmx1cicgOiAnJ31cIiBocmVmPVwiaHR0cHM6Ly9leGFtcGxlLmNvbVwiPnNvbWUgbGluazwvYT5cbjwvcD5cblxuPHN0eWxlPlxuXHQ6cm9vdCB7XG5cdFx0LS1ibHVyLWFtb3VudDogMXB4O1xuXHRcdC0tYmx1ci1hbW91bnQyOiAxcHg7XG5cdH1cblxuXHRwIHtcblx0XHRjb2xvcjogcmVkO1xuXHR9XG5cblx0YSB7XG5cdFx0dGV4dC1kZWNvcmF0aW9uOiBvdmVybGluZTtcblx0XHRjb2xvcjogaW5oZXJpdDtcblx0fVxuXG5cdHAgPiA6bm90KGJ1dHRvbikge1xuXHRcdGZvbnQtd2VpZ2h0OiA3MDA7XG5cdH1cblxuXHQuYmx1ciB7XG5cdFx0ZmlsdGVyOiBibHVyKDFweCk7XG5cdH1cblxuXHQuYmx1cjpob3ZlciB7XG5cdFx0ZmlsdGVyOiBibHVyKHZhcigtLWJsdXItYW1vdW50MikpO1xuXHR9XG5cblx0LmR5bmFtaWMtYmx1ciB7XG5cdFx0ZmlsdGVyOiBibHVyKHZhcigtLWJsdXItYW1vdW50KSk7XG5cdH1cblxuXHQubSB7XG5cdFx0bWFyZ2luOiA0cHggMnB4O1xuXHR9XG5cblx0cCB7XG5cdFx0Zm9udC1mYW1pbHk6IG1vbm9zcGFjZTtcblx0fVxuICp7fTwvc3R5bGU+XG4iXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IjtBQVlBLENBQUMsS0FBSyxDQUFDO0FBQ1AsRUFBRSxrQkFBa0I7QUFDcEIsRUFBRSxtQkFBbUI7QUFDckI7O0FBRUEsQ0FBQyxnQkFBQyxDQUFDO0FBQ0gsRUFBRSxVQUFVO0FBQ1o7O0FBRUEsQ0FBQyxnQkFBQyxDQUFDO0FBQ0gsRUFBRSx5QkFBeUI7QUFDM0IsRUFBRSxjQUFjO0FBQ2hCOztBQUVBLENBQUMsZ0JBQUMsQ0FBQyxDQUFDLHdCQUFDLEtBQUssTUFBTSxDQUFDLENBQUM7QUFDbEIsRUFBRSxnQkFBZ0I7QUFDbEI7O0FBRUEsQ0FBQyxvQkFBSyxDQUFDO0FBQ1AsRUFBRSxpQkFBaUI7QUFDbkI7O0FBRUEsQ0FBQyxvQkFBSyxNQUFNLENBQUM7QUFDYixFQUFFLGlDQUFpQztBQUNuQzs7QUFFQSxDQUFDLDRCQUFhLENBQUM7QUFDZixFQUFFLGdDQUFnQztBQUNsQzs7QUFFQSxDQUFDLGlCQUFFLENBQUM7QUFDSixFQUFFLGVBQWU7QUFDakI7O0FBRUEsQ0FBQyxnQkFBQyxDQUFDO0FBQ0gsRUFBRSxzQkFBc0I7QUFDeEI7QUFDQSxDQUFDLGVBQUMiLCJpZ25vcmVMaXN0IjpbXX0= */
+
+/*
+
+{
+	"version": 3,
+	"file": "+page.svelte",
+	"sources": [ "+page.svelte" ],
+	"sourcesContent": [
+		"<script lang=\"ts\">\n\tlet x = $state(0);\n</script>\n\n<button onclick={() => { x++ }}>Counter: {x}</button>\n\n<p>\n\tBasic frontend\n\t<a class=\"m {x % 5 == 0 ? 'blur dynamic-blur' : ''}\" href=\"https://example.com\">some link</a>\n</p>\n\n<style>\n\t:root {\n\t\t--blur-amount: 1px;\n\t\t--blur-amount2: 1px;\n\t}\n\n\tp {\n\t\tcolor: red;\n\t}\n\n\ta {\n\t\ttext-decoration: overline;\n\t\tcolor: inherit;\n\t}\n\n\tp > :not(button) {\n\t\tfont-weight: 700;\n\t}\n\n\t.blur {\n\t\tfilter: blur(1px);\n\t}\n\n\t.blur:hover {\n\t\tfilter: blur(var(--blur-amount2));\n\t}\n\n\t.dynamic-blur {\n\t\tfilter: blur(var(--blur-amount));\n\t}\n\n\t.m {\n\t\tmargin: 4px 2px;\n\t}\n\n\tp {\n\t\tfont-family: monospace;\n\t}\n *{}</style>\n"
+	],
+	"names": [],
+	"mappings": ";AAYA,CAAC,KAAK,CAAC;AACP,EAAE,kBAAkB;AACpB,EAAE,mBAAmB;AACrB;;AAEA,CAAC,gBAAC,CAAC;AACH,EAAE,UAAU;AACZ;;AAEA,CAAC,gBAAC,CAAC;AACH,EAAE,yBAAyB;AAC3B,EAAE,cAAc;AAChB;;AAEA,CAAC,gBAAC,CAAC,CAAC,wBAAC,KAAK,MAAM,CAAC,CAAC;AAClB,EAAE,gBAAgB;AAClB;;AAEA,CAAC,oBAAK,CAAC;AACP,EAAE,iBAAiB;AACnB;;AAEA,CAAC,oBAAK,MAAM,CAAC;AACb,EAAE,iCAAiC;AACnC;;AAEA,CAAC,4BAAa,CAAC;AACf,EAAE,gCAAgC;AAClC;;AAEA,CAAC,iBAAE,CAAC;AACJ,EAAE,eAAe;AACjB;;AAEA,CAAC,gBAAC,CAAC;AACH,EAAE,sBAAsB;AACxB;AACA,CAAC,eAAC",
+	"ignoreList": []
+}
+
+*/
